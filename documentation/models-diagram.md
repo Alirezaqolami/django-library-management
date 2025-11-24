@@ -1,0 +1,3 @@
+# Datenbankmodell 
+ 
+# 🗃️ Datenbankmodell Diagramm 
